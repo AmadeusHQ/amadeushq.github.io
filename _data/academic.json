@@ -20,9 +20,8 @@
     {
       "title": "Continual Policy Programming for LLM Agents: Learning Executable Policies from Online Experience",
       "authors": "Xinhe Wang*, Ran Qiu*",
-      "venue": "NeurIPS 2026 Workshop: Towards Test-Time Continual Learning",
-      "venue_label": "NeurIPS 2026",
-      "venue_type": "Workshop",
+      "venue": "ICLR 2027",
+      "venue_label": "ICLR 2027",
       "id": "continual-policy-programming"
     },
     {
